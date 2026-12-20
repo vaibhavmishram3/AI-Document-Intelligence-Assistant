@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+data/
+chroma_db/
+app/services/*.pdf
+app/test_pdf.py
